@@ -11,7 +11,6 @@ Open the GitHub Pages link (or `index.html` on your computer).
 | → / Space / Page Down | Next slide |
 | ← / Page Up | Previous slide |
 | F | Full screen |
-| N | Show or hide speaker notes |
 | Home / End | First / last slide |
 
 Clickers that send Page Up / Page Down work too. Add `#5` to the address to jump to slide 5.
