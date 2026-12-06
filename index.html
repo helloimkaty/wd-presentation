@@ -97,6 +97,11 @@ h3 { font-size: 32px; line-height: 1.2; font-weight: 600; margin: 0 0 12px; lett
 .wide.bare img { border: 0; background: none; border-radius: 0; }
 .wide.crop img { height: 330px; object-fit: cover; object-position: top left; }
 
+/* screenshot you can scroll through while presenting */
+.scrollshot { margin: 0; aspect-ratio: 16 / 10; overflow-y: auto; overscroll-behavior: contain; border-radius: 28px; border: 1px solid var(--line-light); background: #fff; scrollbar-width: thin; scrollbar-color: #B9C3E3 transparent; }
+.scrollshot img { display: block; width: 100%; height: auto; }
+.scrollshot:focus-visible { outline: 3px solid var(--accent-deep); outline-offset: 4px; }
+
 /* lists */
 .ticks { list-style: none; margin: 40px 0 0; padding: 0; display: flex; flex-direction: column; gap: 22px; }
 .ticks li { position: relative; padding-left: 52px; font-size: 30px; line-height: 1.35; }
@@ -239,7 +244,7 @@ body:hover .nav, .nav:focus-within { opacity: 1; }
       </ul>
       <p class="lead in d4" style="font-size:28px">If I was rebuilding anyway, I might as well make something more ambitious.</p>
     </div>
-    <figure class="shot in d2"><img src="images/figma-make-site.png" alt="The original KOSA Icons website built in Figma Make"><div class="ph"><div>Screenshot of the original Figma Make site<br><code>images/figma-make-site.png</code></div></div></figure>
+    <figure class="scrollshot in d2" tabindex="0" aria-label="Scrollable screenshot of the original Figma Make site"><img src="images/figma-make-site.jpg" alt="The full original KOSA Icons website built in Figma Make, from the hero to the footer" width="1440" height="4696"></figure>
   </div>
   <div class="notes"><p>Here’s the original website I built in Figma Make. It’s a pretty simple site, but even so the proportions weren’t always accurate, the UI wasn’t quite right, and responsiveness kept breaking.</p><p>So I decided: if I’m rebuilding it anyway, let’s make it more ambitious — more animations, more features, a much better experience. And this time I felt confident enough to try.</p></div>
 </section>
@@ -501,6 +506,7 @@ body:hover .nav, .nav:focus-within { opacity: 1; }
     cur = i;
     slides[cur].classList.add('active');
     slides[cur].removeAttribute('aria-hidden');
+    slides[cur].querySelectorAll('.scrollshot').forEach(function (el) { el.scrollTop = 0; });
     bar.style.width = ((cur + 1) / total * 100) + '%';
     document.title = slides[cur].dataset.title + ' · Building and launching a digital product with AI';
     var n = slides[cur].querySelector('.notes');
