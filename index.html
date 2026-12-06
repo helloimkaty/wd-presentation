@@ -116,6 +116,9 @@ h3 { font-size: 32px; line-height: 1.2; font-weight: 600; margin: 0 0 12px; lett
 .slide.active .setup .s2 { animation-delay: .15s; } .slide.active .setup .s3 { animation-delay: .35s; } .slide.active .setup .s4 { animation-delay: .5s; } .slide.active .setup .s5 { animation-delay: .7s; }
 @keyframes fadein { from { opacity: 0; } }
 
+/* the prompt, shown as a chat message */
+.prompt { margin: 0; padding: 32px 36px; border-radius: 28px 28px 28px 8px; background: rgba(124,155,255,.1); border: 1px solid var(--line-dark); font-size: 28px; line-height: 1.5; color: #E3E8F8; }
+
 /* lists */
 .ticks { list-style: none; margin: 40px 0 0; padding: 0; display: flex; flex-direction: column; gap: 22px; }
 .ticks li { position: relative; padding-left: 52px; font-size: 30px; line-height: 1.35; }
@@ -410,6 +413,25 @@ body:hover .nav, .nav:focus-within { opacity: 1; }
 </section>
 
 <!-- 14 -->
+<section class="slide navy" data-title="Testing the MCP">
+  <p class="eyebrow">Testing the MCP integration</p>
+  <h2 class="in">Did the MCP work? I tested it with one prompt</h2>
+  <div class="split" style="margin-top:44px;flex:none;align-items:start">
+    <div>
+      <p class="tag in d1">My prompt</p>
+      <p class="prompt in d1">hey lets create some simple landing page for coffee shop with kosa icons. find mcp and connect to mcp on kosaicons.com. use green colors for main colors of website and some nice typography. tell me if something is wrong so i can adjust it</p>
+      <ul class="ticks in d2" style="margin-top:44px">
+        <li>It found the KOSA Icons MCP and connected to it</li>
+        <li>Every icon on the page comes from my library</li>
+        <li>A working coffee shop landing page, from one prompt</li>
+      </ul>
+    </div>
+    <figure class="scrollshot tall in d2" style="height:600px" tabindex="0" aria-label="Scrollable screenshot of the coffee shop page built through the KOSA Icons MCP"><img src="images/mcp-test-coffee.jpg" alt="Fern and Foam, a green coffee shop landing page whose icons all come from KOSA Icons through the MCP server" width="1440" height="2370"></figure>
+  </div>
+  <div class="notes"><p>Once the MCP server was live, I wanted to check that it actually worked. So I gave an AI assistant this one prompt, exactly as I typed it: create a simple coffee shop landing page with KOSA icons, find the MCP on kosaicons.com and connect to it.</p><p>It found the MCP, connected, and built this page. Every icon you see here comes from KOSA Icons through the MCP, so the integration was working.</p></div>
+</section>
+
+<!-- 15 -->
 <section class="slide light" data-title="Accessibility">
   <p class="eyebrow">Accessibility</p>
   <h2 class="in">One of the longest tasks I gave Claude: about 20 minutes to audit the whole site</h2>
@@ -432,7 +454,7 @@ body:hover .nav, .nav:focus-within { opacity: 1; }
   <div class="notes"><p>Once the website and integrations were in place, I looked at accessibility. This was one of the longest tasks I gave Claude — around 20 minutes analyzing the site and identifying issues.</p><p>Most were in the underlying development: heading structure, semantic elements, keyboard navigation, accessible interactive elements. Some were visual decisions I had to make, mostly color contrast. The goal was to make the site usable for people who use the web differently, including those relying on assistive technology or a keyboard.</p></div>
 </section>
 
-<!-- 15 -->
+<!-- 16 -->
 <section class="slide light" data-title="Cross-checking">
   <p class="eyebrow">Using several AI tools to cross-check</p>
   <h2 class="in">When I don’t fully understand the tech, I don’t trust a single AI</h2>
@@ -447,7 +469,7 @@ body:hover .nav, .nav:focus-within { opacity: 1; }
   <div class="notes"><p>Because I’m working with technologies I don’t fully understand, I don’t like relying on one AI tool for every decision. I jump between Claude and ChatGPT to cross-check, and sometimes ask Gemini or Grok too.</p><p>If one tool gives me wrong information, another might catch it. That doesn’t guarantee correctness, but it helps me spot inconsistencies and questions that deserve more investigation — which matters most when you’re outside your area of expertise.</p></div>
 </section>
 
-<!-- 16 -->
+<!-- 17 -->
 <section class="slide dark" data-title="Hosting, analytics, SEO">
   <p class="eyebrow">Hosting, analytics and SEO</p>
   <h2 class="in">Getting launch-ready meant questions I’d never had to ask</h2>
@@ -460,7 +482,7 @@ body:hover .nav, .nav:focus-within { opacity: 1; }
   <div class="notes"><p>Then came the technical side of launching. Where to store the source code, where to host the site, what analytics to use, and whether I even needed cookies.</p><p>I also wanted it properly set up for search engines, so we worked on the sitemap, robots.txt, canonical URLs, metadata and Open Graph images for link sharing. Claude did most of the implementation, with extra research through ChatGPT.</p></div>
 </section>
 
-<!-- 17 -->
+<!-- 18 -->
 <section class="slide navy" data-title="Figma Community">
   <p class="eyebrow">Publishing to the Figma Community</p>
   <div class="split wide-img">
@@ -478,7 +500,7 @@ body:hover .nav, .nav:focus-within { opacity: 1; }
   <div class="notes"><p>Ultimately, I wanted to make a Figma Community file too. It’s another way for people to discover the website, and it makes the icons more accessible for people who prefer working that way.</p><p>Claude uploaded more than 3,000 icons in less than 15 minutes or so. It was extremely quick and saved me a lot of time again. I set up just one panel of icons as an example, and it copied the rules from there. Almost everything in this community file was added by Claude.</p><p>I also asked whether I could make a plugin. It said it actually can make one, but let’s see how popular the icons get first, and whether there’s a need for me to work on this any more.</p></div>
 </section>
 
-<!-- 18 -->
+<!-- 19 -->
 <section class="slide band" data-title="Recap">
   <p class="eyebrow">Where it ended up</p>
   <p class="statement in">From icons in a Figma file to a website with its own library, integrations and infrastructure.</p>
@@ -490,7 +512,7 @@ body:hover .nav, .nav:focus-within { opacity: 1; }
   <div class="notes"><p>So that’s how the project evolved from a collection of icons in a Figma file into an actual website with its own library, integrations and technical infrastructure.</p><p>And if you’re still waiting to try because others seem further ahead — share what you learn anyway. Fatih’s talk is the reason I tried this.</p></div>
 </section>
 
-<!-- 19 -->
+<!-- 20 -->
 <section class="slide dark" data-title="Thank you" style="justify-content:center">
   <svg class="in" style="width:96px;height:96px;margin-bottom:48px" aria-label="KOSA Icons logo"><use href="#logo"/></svg>
   <h1 class="in d1">Thank you</h1>

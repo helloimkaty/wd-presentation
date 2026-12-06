@@ -18,7 +18,7 @@ Clickers that send Page Up / Page Down work too. Add `#5` to the address to jump
 
 ## Screenshots
 
-Slide 17 has a space for your images. Put the files in the `images` folder with these exact names:
+Slide 18 has a space for your images. Put the files in the `images` folder with these exact names:
 
 
 - `images/figma-community.png`: the KOSA Icons file on the Figma Community
