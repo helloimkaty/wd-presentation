@@ -18,11 +18,4 @@ Clickers that send Page Up / Page Down work too. Add `#5` to the address to jump
 
 ## Screenshots
 
-Slide 18 has a space for your images. Put the files in the `images` folder with these exact names:
-
-
-- `images/figma-community.png`: the KOSA Icons file on the Figma Community
-
-Until a file is there, the slide shows a dashed placeholder with the file name.
-
-Slide 5 shows the original Figma Make site (`images/figma-make-site.jpg`) in a frame you can scroll with the mouse or trackpad while you talk.
+All screenshots are in the `images` folder. Slide 5 shows the original Figma Make site (`images/figma-make-site.jpg`) in a frame you can scroll with the mouse or trackpad while you talk.
