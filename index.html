@@ -106,6 +106,16 @@ h3 { font-size: 32px; line-height: 1.2; font-weight: 600; margin: 0 0 12px; lett
 .scrollshot.tall { aspect-ratio: auto; height: 560px; }
 .scrollshot:focus-visible { outline: 3px solid var(--accent-deep); outline-offset: 4px; }
 
+/* setup diagram */
+.setup { display: block; width: 1664px; height: 560px; margin-top: 64px; overflow: visible; }
+.setup .lbl { font: 600 30px var(--font); fill: #2C5CF2; }
+.setup .bt { font: 600 34px var(--font); fill: #0E1020; }
+.setup .bt.mono { font-family: var(--mono); font-weight: 600; font-size: 30px; }
+.setup .box { fill: #FFFFFF; stroke: #E3E6EE; stroke-width: 2; }
+.slide.active .setup .sg { animation: fadein .5s ease-out both; }
+.slide.active .setup .s2 { animation-delay: .15s; } .slide.active .setup .s3 { animation-delay: .35s; } .slide.active .setup .s4 { animation-delay: .5s; } .slide.active .setup .s5 { animation-delay: .7s; }
+@keyframes fadein { from { opacity: 0; } }
+
 /* lists */
 .ticks { list-style: none; margin: 40px 0 0; padding: 0; display: flex; flex-direction: column; gap: 22px; }
 .ticks li { position: relative; padding-left: 52px; font-size: 30px; line-height: 1.35; }
@@ -352,6 +362,37 @@ body:hover .nav, .nav:focus-within { opacity: 1; }
 </section>
 
 <!-- 12 -->
+<section class="slide light" data-title="How the setup worked">
+  <p class="eyebrow">How the setup worked</p>
+  <h2 class="in">How the integrations came together</h2>
+  <svg class="setup" viewBox="0 0 1664 560" role="img" aria-label="Diagram: Node.js, npm and the React and Vue zip packages all feed into the terminal, which produces the npm integration. Claude orchestrates and oversees the whole process.">
+    <defs><marker id="ah" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="12" markerHeight="12" orient="auto"><path d="M1 1L11 6L1 11" fill="none" stroke="#2C5CF2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+    <g class="sg s1">
+      <text x="0" y="30" class="lbl">Claude, orchestrating and overseeing</text>
+      <path d="M2 130V66H1662V130" fill="none" stroke="#2C5CF2" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g class="sg s2">
+      <rect x="0" y="160" width="400" height="104" rx="22" class="box"/><text x="36" y="222" class="bt">Node.js</text>
+      <rect x="0" y="300" width="400" height="104" rx="22" class="box"/><text x="36" y="362" class="bt">npm</text>
+      <rect x="0" y="440" width="400" height="104" rx="22" class="box"/><text x="36" y="501" class="bt mono">React.zip / Vue.zip</text>
+    </g>
+    <g class="sg s3" fill="none" stroke="#9AA6CC" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M400 212H520V492H400"/><path d="M400 352H520"/><path d="M520 352H628" stroke="#2C5CF2" marker-end="url(#ah)"/>
+    </g>
+    <g class="sg s4">
+      <rect x="640" y="292" width="380" height="120" rx="22" fill="#0E1020"/>
+      <text x="684" y="363" class="bt mono" style="fill:#F4F4F5"><tspan style="fill:#5B82F5">&gt;_</tspan>  Terminal</text>
+      <path d="M1020 352H1128" fill="none" stroke="#2C5CF2" stroke-width="3" stroke-linecap="round" marker-end="url(#ah)"/>
+    </g>
+    <g class="sg s5">
+      <rect x="1140" y="292" width="524" height="120" rx="22" fill="#2C5CF2"/>
+      <text x="1184" y="363" class="bt" style="fill:#FBFBF8">npm integration</text>
+    </g>
+  </svg>
+  <div class="notes"><p>Here’s roughly how the setup worked. Node.js, npm and the React and Vue packages all came together in the terminal, and that’s what produced the npm integration.</p><p>Claude was orchestrating and overseeing the whole process: it told me what each piece was for and what to run next.</p></div>
+</section>
+
+<!-- 13 -->
 <section class="slide dark" data-title="The screenshot loop">
   <p class="eyebrow">How Claude guided the setup</p>
   <h2 class="in">My method for the technical part: screenshot, ask, follow</h2>
@@ -364,12 +405,10 @@ body:hover .nav, .nav:focus-within { opacity: 1; }
     <svg class="arr in d3" aria-hidden="true"><use href="#arrow"/></svg>
     <div class="st in d4"><p class="n">04</p><h3>Repeat</h3><p class="txt">Until Node.js, npm and the packages were ready.</p></div>
   </div>
-  <div class="spacer"></div>
-  <p class="foot"><b>Honestly:</b> I couldn’t explain everything happening behind the scenes. That’s part of why I wanted to share this.</p>
   <div class="notes"><p>Claude guided me through the entire technical setup: which accounts I needed, what software to install, how to prepare the packages. I installed Node.js, worked with npm, and prepared the React, Vue and MCP packages.</p><p>And I mean it really guided me. I’d take a screenshot of whatever was on my screen, send it to Claude, and it told me exactly what to do next. I genuinely couldn’t explain everything happening behind the scenes — and that’s part of why I wanted to share this.</p></div>
 </section>
 
-<!-- 13 -->
+<!-- 14 -->
 <section class="slide light" data-title="Accessibility">
   <p class="eyebrow">Accessibility</p>
   <h2 class="in">One of the longest tasks I gave Claude: about 20 minutes to audit the whole site</h2>
@@ -392,7 +431,7 @@ body:hover .nav, .nav:focus-within { opacity: 1; }
   <div class="notes"><p>Once the website and integrations were in place, I looked at accessibility. This was one of the longest tasks I gave Claude — around 20 minutes analyzing the site and identifying issues.</p><p>Most were in the underlying development: heading structure, semantic elements, keyboard navigation, accessible interactive elements. Some were visual decisions I had to make, mostly color contrast. The goal was to make the site usable for people who use the web differently, including those relying on assistive technology or a keyboard.</p></div>
 </section>
 
-<!-- 14 -->
+<!-- 15 -->
 <section class="slide light" data-title="Cross-checking">
   <p class="eyebrow">Using several AI tools to cross-check</p>
   <h2 class="in">When I don’t fully understand the tech, I don’t trust a single AI</h2>
@@ -407,7 +446,7 @@ body:hover .nav, .nav:focus-within { opacity: 1; }
   <div class="notes"><p>Because I’m working with technologies I don’t fully understand, I don’t like relying on one AI tool for every decision. I jump between Claude and ChatGPT to cross-check, and sometimes ask Gemini or Grok too.</p><p>If one tool gives me wrong information, another might catch it. That doesn’t guarantee correctness, but it helps me spot inconsistencies and questions that deserve more investigation — which matters most when you’re outside your area of expertise.</p></div>
 </section>
 
-<!-- 15 -->
+<!-- 16 -->
 <section class="slide dark" data-title="Hosting, analytics, SEO">
   <p class="eyebrow">Hosting, analytics and SEO</p>
   <h2 class="in">Getting launch-ready meant questions I’d never had to ask</h2>
@@ -420,7 +459,7 @@ body:hover .nav, .nav:focus-within { opacity: 1; }
   <div class="notes"><p>Then came the technical side of launching. Where to store the source code, where to host the site, what analytics to use, and whether I even needed cookies.</p><p>I also wanted it properly set up for search engines, so we worked on the sitemap, robots.txt, canonical URLs, metadata and Open Graph images for link sharing. Claude did most of the implementation, with extra research through ChatGPT.</p></div>
 </section>
 
-<!-- 16 -->
+<!-- 17 -->
 <section class="slide navy" data-title="Figma Community">
   <p class="eyebrow">Publishing to the Figma Community</p>
   <div class="split wide-img">
@@ -438,7 +477,7 @@ body:hover .nav, .nav:focus-within { opacity: 1; }
   <div class="notes"><p>Ultimately, I wanted to make a Figma Community file too. It’s another way for people to discover the website, and it makes the icons more accessible for people who prefer working that way.</p><p>Claude uploaded more than 3,000 icons in less than 15 minutes or so. It was extremely quick and saved me a lot of time again. I set up just one panel of icons as an example, and it copied the rules from there. Almost everything in this community file was added by Claude.</p><p>I also asked whether I could make a plugin. It said it actually can make one, but let’s see how popular the icons get first, and whether there’s a need for me to work on this any more.</p></div>
 </section>
 
-<!-- 17 -->
+<!-- 18 -->
 <section class="slide band" data-title="Recap">
   <p class="eyebrow">Where it ended up</p>
   <p class="statement in">From icons in a Figma file to a website with its own library, integrations and infrastructure.</p>
@@ -450,7 +489,7 @@ body:hover .nav, .nav:focus-within { opacity: 1; }
   <div class="notes"><p>So that’s how the project evolved from a collection of icons in a Figma file into an actual website with its own library, integrations and technical infrastructure.</p><p>And if you’re still waiting to try because others seem further ahead — share what you learn anyway. Fatih’s talk is the reason I tried this.</p></div>
 </section>
 
-<!-- 18 -->
+<!-- 19 -->
 <section class="slide dark" data-title="Thank you" style="justify-content:center">
   <svg class="in" style="width:96px;height:96px;margin-bottom:48px" aria-label="KOSA Icons logo"><use href="#logo"/></svg>
   <h1 class="in d1">Thank you</h1>
