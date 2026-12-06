@@ -100,6 +100,10 @@ h3 { font-size: 32px; line-height: 1.2; font-weight: 600; margin: 0 0 12px; lett
 /* screenshot you can scroll through while presenting */
 .scrollshot { margin: 0; aspect-ratio: 16 / 10; overflow-y: auto; overscroll-behavior: contain; border-radius: 28px; border: 1px solid var(--line-light); background: #fff; scrollbar-width: thin; scrollbar-color: #B9C3E3 transparent; }
 .scrollshot img { display: block; width: 100%; height: auto; }
+.dark .scrollshot, .navy .scrollshot { border-color: var(--line-dark); background: #0A0B13; scrollbar-color: #3A4775 transparent; }
+.flow.vstack { flex-direction: column; gap: 16px; margin-top: 0; }
+.flow.vstack .st { padding: 26px 32px; }
+.scrollshot.tall { aspect-ratio: auto; height: 560px; }
 .scrollshot:focus-visible { outline: 3px solid var(--accent-deep); outline-offset: 4px; }
 
 /* lists */
@@ -266,17 +270,14 @@ body:hover .nav, .nav:focus-within { opacity: 1; }
 <section class="slide navy" data-title="Building the landing page">
   <p class="eyebrow">The new landing page</p>
   <h2 class="in">I designed it, handed Claude the pieces, and it got almost everything right</h2>
-  <div class="flow">
-    <div class="st in d1"><p class="n">01</p><h3>Design in Figma</h3><p class="txt">The landing page, fully redesigned.</p></div>
-    <svg class="arr in d1" aria-hidden="true"><use href="#arrow"/></svg>
-    <div class="st in d2"><p class="n">02</p><h3>Export the SVGs</h3><p class="txt">Straight from the design file.</p></div>
-    <svg class="arr in d2" aria-hidden="true"><use href="#arrow"/></svg>
-    <div class="st in d3"><p class="n">03</p><h3>Add a reference image</h3><p class="txt">So Claude sees the full layout.</p></div>
-    <svg class="arr in d3" aria-hidden="true"><use href="#arrow"/></svg>
-    <div class="st in d4"><p class="n">04</p><h3>Claude builds it</h3><p class="txt">Then I tune mobile and tablet.</p></div>
+  <div class="split" style="margin-top:44px;flex:none">
+    <figure class="scrollshot tall in d1" tabindex="0" aria-label="Scrollable screenshot of the new KOSA Icons landing page"><img src="images/new-landing.jpg" alt="The new KOSA Icons landing page, from the hero with flipping category cards down to the footer" width="1920" height="5613"></figure>
+    <div class="flow vstack">
+      <div class="st in d2"><p class="n">01</p><h3>Design in Figma</h3><p class="txt">The landing page, fully redesigned.</p></div>
+      <div class="st in d3"><p class="n">02</p><h3>Export the SVGs and add a reference image</h3><p class="txt">So Claude has every piece and sees the full layout.</p></div>
+      <div class="st in d4"><p class="n">03</p><h3>Claude builds it</h3><p class="txt">Then I tune mobile and tablet.</p></div>
+    </div>
   </div>
-  <div class="spacer"></div>
-  <p class="foot"><b>Much faster,</b> and nowhere near as many tokens burned as with Figma Make.</p>
   <div class="notes"><p>The icon library stayed close to my original Figma design, with some improvements, but the landing page was completely redesigned.</p><p>I designed it myself, exported the SVGs, gave Claude a reference image and asked it to build it. Surprisingly, it got almost everything right. Mobile and tablet still needed adjusting, but it was much faster, and I wasn’t burning through nearly as many tokens. A pretty encouraging start.</p></div>
 </section>
 
