@@ -18,7 +18,7 @@ Clickers that send Page Up / Page Down work too. Add `#5` to the address to jump
 
 ## Screenshots
 
-Slides 4, 8 and 15 have spaces for your images. Put the files in the `images` folder with these exact names:
+Slides 5, 9 and 16 have spaces for your images. Put the files in the `images` folder with these exact names:
 
 - `images/figma-make-site.png`: the original site built in Figma Make
 - `images/landing-animation.gif`: the landing page animation (a GIF or PNG renamed to this works)
