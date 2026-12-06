@@ -1,6 +1,6 @@
-# Building KOSA Icons with Claude
+# Building and launching a digital product with AI
 
-A talk about how KOSA Icons went from a Figma file to a website. It's a single-page slide deck that runs in any browser.
+A talk about how I built and launched KOSA Icons with AI tools. It's a single-page slide deck that runs in any browser.
 
 ## Presenting
 
@@ -18,7 +18,7 @@ Clickers that send Page Up / Page Down work too. Add `#5` to the address to jump
 
 ## Screenshots
 
-Slides 3, 7 and 14 have spaces for your images. Put the files in the `images` folder with these exact names:
+Slides 4, 8 and 15 have spaces for your images. Put the files in the `images` folder with these exact names:
 
 - `images/figma-make-site.png`: the original site built in Figma Make
 - `images/landing-animation.gif`: the landing page animation (a GIF or PNG renamed to this works)
