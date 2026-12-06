@@ -18,9 +18,10 @@ Clickers that send Page Up / Page Down work too. Add `#5` to the address to jump
 
 ## Screenshots
 
-Slides 4 and 7 have spaces for your images. Put the files in the `images` folder with these exact names:
+Slides 3, 7 and 14 have spaces for your images. Put the files in the `images` folder with these exact names:
 
 - `images/figma-make-site.png`: the original site built in Figma Make
 - `images/landing-animation.gif`: the landing page animation (a GIF or PNG renamed to this works)
+- `images/figma-community.png`: the KOSA Icons file on the Figma Community
 
 Until a file is there, the slide shows a dashed placeholder with the file name.

@@ -197,30 +197,18 @@ body:hover .nav, .nav:focus-within { opacity: 1; }
 <section class="slide light" data-title="How it all started">
   <p class="eyebrow">How it all started</p>
   <h2 class="in">I’d designed my icons in Figma for years, so my first idea was to build the website there too</h2>
-  <div class="grid g3">
+  <div class="grid g4">
     <div class="card in d1"><p class="tag">Problem 1</p><h3>It misread my SVGs</h3><p class="txt">Figma Make didn’t interpret my icon files correctly.</p></div>
     <div class="card in d2"><p class="tag">Problem 2</p><h3>It misunderstood my prompts</h3><p class="txt">What I asked for and what I got kept drifting apart.</p></div>
     <div class="card in d3"><p class="tag">Problem 3</p><h3>It built things I didn’t ask for</h3><p class="txt">Unrequested features showed up in the build.</p></div>
+    <div class="card in d4"><p class="tag">Problem 4</p><h3>A month of tokens, gone in hours</h3><p class="txt">One or two sessions of an hour or two used up my whole monthly allowance.</p></div>
   </div>
   <div class="spacer"></div>
   <p class="foot"><b>Several subscriptions and months later,</b> I still wasn’t getting the results I wanted.</p>
-  <div class="notes"><p>I started experimenting with Figma Make, and after several rounds of subscriptions and months of trying, I still wasn’t getting what I wanted.</p><p>Because I had no experience with other AI website builders, I kept trying to make it work for much longer than I probably should have. Eventually I decided to try something else.</p><p>A lot of you have been using AI tools for much longer than me, so I’m not sure how much I can teach — but I figured sharing my experience might still be useful.</p></div>
+  <div class="notes"><p>I started experimenting with Figma Make, and after several rounds of subscriptions and months of trying, I still wasn’t getting what I wanted.</p><p>And it was expensive: I’d use it for a one- or two-hour session and my whole month’s tokens would be gone.</p><p>Because I had no experience with other AI website builders, I kept trying to make it work for much longer than I probably should have. Eventually I decided to try something else.</p><p>A lot of you have been using AI tools for much longer than me, so I’m not sure how much I can teach — but I figured sharing my experience might still be useful.</p></div>
 </section>
 
 <!-- 3 -->
-<section class="slide dark" data-title="Codex vs Claude">
-  <p class="eyebrow">Experimenting with Codex and Claude</p>
-  <h2 class="in">I tested both on a small game first, and one difference decided it</h2>
-  <div class="vs">
-    <div class="card in d1"><span class="badge no">Codex</span><h3>Inconsistent SVGs</h3><p class="txt">Some of my exported icons came out changed, much like with Figma Make.</p></div>
-    <div class="card pick in d2"><span class="badge yes">Claude</span><h3>What I designed is what I got</h3><p class="txt">My Figma SVG exports came through intact.</p></div>
-  </div>
-  <div class="spacer"></div>
-  <p class="foot"><b>Why it mattered:</b> with over a thousand icons, there was no way to inspect every one by hand.</p>
-  <div class="notes"><p>Before the icon library, I’d built a small game with both Codex and Claude to compare them. Claude was much better at preserving the SVGs I exported from Figma — essentially, what I designed in Figma was what I got in Claude.</p><p>With over a thousand icons, I couldn’t manually check each one, so that settled it. I still used ChatGPT for reviewing legal documents, the privacy policy and second opinions on technical decisions, but most of the development happened in Claude.</p></div>
-</section>
-
-<!-- 4 -->
 <section class="slide light" data-title="The original website">
   <p class="eyebrow">From Figma Make to a new website</p>
   <div class="split wide-img">
@@ -236,6 +224,19 @@ body:hover .nav, .nav:focus-within { opacity: 1; }
     <figure class="shot in d2"><img src="images/figma-make-site.png" alt="The original KOSA Icons website built in Figma Make"><div class="ph"><div>Screenshot of the original Figma Make site<br><code>images/figma-make-site.png</code></div></div></figure>
   </div>
   <div class="notes"><p>Here’s the original website I built in Figma Make. It’s a pretty simple site, but even so the proportions weren’t always accurate, the UI wasn’t quite right, and responsiveness kept breaking.</p><p>So I decided: if I’m rebuilding it anyway, let’s make it more ambitious — more animations, more features, a much better experience. And this time I felt confident enough to try.</p></div>
+</section>
+
+<!-- 4 -->
+<section class="slide dark" data-title="Codex vs Claude">
+  <p class="eyebrow">Experimenting with Codex and Claude</p>
+  <h2 class="in">I tested both on a small game first, and one difference decided it</h2>
+  <div class="vs">
+    <div class="card in d1"><span class="badge no">Codex</span><h3>Inconsistent SVGs</h3><p class="txt">Some of my exported icons came out changed, much like with Figma Make.</p></div>
+    <div class="card pick in d2"><span class="badge yes">Claude</span><h3>What I designed is what I got</h3><p class="txt">My Figma SVG exports came through intact.</p></div>
+  </div>
+  <div class="spacer"></div>
+  <p class="foot"><b>Why it mattered:</b> with over a thousand icons, there was no way to inspect every one by hand.</p>
+  <div class="notes"><p>Before the icon library, I’d built a small game with both Codex and Claude to compare them. Claude was much better at preserving the SVGs I exported from Figma — essentially, what I designed in Figma was what I got in Claude.</p><p>With over a thousand icons, I couldn’t manually check each one, so that settled it. I still used ChatGPT for reviewing legal documents, the privacy policy and second opinions on technical decisions, but most of the development happened in Claude.</p></div>
 </section>
 
 <!-- 5 -->
@@ -269,7 +270,7 @@ body:hover .nav, .nav:focus-within { opacity: 1; }
     </div>
   </div>
   <p class="foot" style="margin-top:40px"><b>The rule I learned:</b> say what you want it to do, and also what you <b>don’t</b> want it to do.</p>
-  <div class="notes"><p>I quickly noticed I had to be much more specific. With ChatGPT or Gemini I’m usually having a conversation. But with Claude in a coding environment, that same conversation becomes real changes to your project.</p><p>You think you’re discussing an idea, and suddenly it’s running commands and building things you never explicitly asked for. That was a learning curve: be clear about what you want, and what you don’t want.</p></div>
+  <div class="notes"><p>I quickly noticed I had to be much more specific. With ChatGPT or Gemini I’m usually having a conversation. But with Claude in a coding environment, that same conversation becomes real changes to your project.</p><p>You think you’re discussing an idea, and suddenly it’s running commands and building things you never explicitly asked for. That was a learning curve: be clear about what you want, and what you don’t want.</p><p>It can work in your favor, too. When we were adding search tags to the icons, Claude automatically gave the X icon a “twitter” tag. I never asked for that, but it’s exactly what people would type when they search for it.</p></div>
 </section>
 
 <!-- 7 -->
@@ -292,37 +293,6 @@ body:hover .nav, .nav:focus-within { opacity: 1; }
 </section>
 
 <!-- 8 -->
-<section class="slide band" data-title="Integrations">
-  <p class="eyebrow">Building features and integrations</p>
-  <p class="statement in">I had no idea what npm, Node.js, React or Vue were.</p>
-  <p class="lead in d1" style="font-size:40px;color:#FBFBF8">Somehow I built integrations for all of them.</p>
-  <div class="grid g3" style="margin-top:72px">
-    <div class="card in d2"><p class="tag" style="color:#DDE5FF">Package</p><h3>React</h3><p class="txt">KOSA icons as React components.</p></div>
-    <div class="card in d3"><p class="tag" style="color:#DDE5FF">Package</p><h3>Vue</h3><p class="txt">The same icons for Vue projects.</p></div>
-    <div class="card in d4"><p class="tag" style="color:#DDE5FF">Server</p><h3>MCP</h3><p class="txt">So AI assistants can search and use the icons.</p></div>
-  </div>
-  <div class="notes"><p>Now the fun part — or, more accurately, the black hole of this project for me. I had absolutely no idea what npm was, what Node.js was, or what React and Vue actually did. And somehow I ended up building integrations for all of them. So, hopefully, they work!</p><p>I researched other icon libraries — Lucide already offers integrations for different frameworks — and wanted KOSA Icons to support React, Vue and MCP too. Figma Make had failed here: instead of connecting my own icons, it linked to Lucide’s existing packages. I didn’t have that problem with Claude.</p></div>
-</section>
-
-<!-- 9 -->
-<section class="slide dark" data-title="The screenshot loop">
-  <p class="eyebrow">How Claude guided the setup</p>
-  <h2 class="in">My method for the technical part: screenshot, ask, follow</h2>
-  <div class="flow">
-    <div class="st in d1"><p class="n">01</p><h3>Screenshot</h3><p class="txt">Whatever was on my screen.</p></div>
-    <svg class="arr in d1" aria-hidden="true"><use href="#arrow"/></svg>
-    <div class="st in d2"><p class="n">02</p><h3>Send to Claude</h3><p class="txt">“What do I do next?”</p></div>
-    <svg class="arr in d2" aria-hidden="true"><use href="#arrow"/></svg>
-    <div class="st in d3"><p class="n">03</p><h3>Follow the steps</h3><p class="txt">Accounts, installs, package setup.</p></div>
-    <svg class="arr in d3" aria-hidden="true"><use href="#arrow"/></svg>
-    <div class="st in d4"><p class="n">04</p><h3>Repeat</h3><p class="txt">Until Node.js, npm and the packages were ready.</p></div>
-  </div>
-  <div class="spacer"></div>
-  <p class="foot"><b>Honestly:</b> I couldn’t explain everything happening behind the scenes. That’s part of why I wanted to share this.</p>
-  <div class="notes"><p>Claude guided me through the entire technical setup: which accounts I needed, what software to install, how to prepare the packages. I installed Node.js, worked with npm, and prepared the React, Vue and MCP packages.</p><p>And I mean it really guided me. I’d take a screenshot of whatever was on my screen, send it to Claude, and it told me exactly what to do next. I genuinely couldn’t explain everything happening behind the scenes — and that’s part of why I wanted to share this.</p></div>
-</section>
-
-<!-- 10 -->
 <section class="slide navy" data-title="Keeping it consistent">
   <p class="eyebrow">Keeping everything consistent</p>
   <div class="split" style="grid-template-columns:6fr 5fr">
@@ -343,6 +313,37 @@ body:hover .nav, .nav:focus-within { opacity: 1; }
 - Don’t edit exported SVG paths</pre>
   </div>
   <div class="notes"><p>Something that really helped was documenting the project’s rules in Markdown files. Fatih showed something similar in his presentation — an .md file in VS Code defining rules that stay consistent throughout development. I adopted the same approach for the design and development rules the AI should follow, and it was especially helpful as the project got more complex.</p><p>I want to thank Fatih, because that gave me an extra push to experiment with Claude myself. It’s a good example of why sharing these experiences is valuable, even when we think everyone else already knows more. [The code on screen is an illustration — swap in lines from your real file if you like.]</p></div>
+</section>
+
+<!-- 9 -->
+<section class="slide band" data-title="Integrations">
+  <p class="eyebrow">Building features and integrations</p>
+  <p class="statement in">I had no idea what npm, Node.js, React or Vue were.</p>
+  <p class="lead in d1" style="font-size:40px;color:#FBFBF8">Somehow I built integrations for all of them.</p>
+  <div class="grid g3" style="margin-top:72px">
+    <div class="card in d2"><p class="tag" style="color:#DDE5FF">Package</p><h3>React</h3><p class="txt">KOSA icons as React components.</p></div>
+    <div class="card in d3"><p class="tag" style="color:#DDE5FF">Package</p><h3>Vue</h3><p class="txt">The same icons for Vue projects.</p></div>
+    <div class="card in d4"><p class="tag" style="color:#DDE5FF">Server</p><h3>MCP</h3><p class="txt">So AI assistants can search and use the icons.</p></div>
+  </div>
+  <div class="notes"><p>Now the fun part — or, more accurately, the black hole of this project for me. I had absolutely no idea what npm was, what Node.js was, or what React and Vue actually did. And somehow I ended up building integrations for all of them. So, hopefully, they work!</p><p>I researched other icon libraries — Lucide already offers integrations for different frameworks — and wanted KOSA Icons to support React, Vue and MCP too. Figma Make had failed here: instead of connecting my own icons, it linked to Lucide’s existing packages. I didn’t have that problem with Claude.</p></div>
+</section>
+
+<!-- 10 -->
+<section class="slide dark" data-title="The screenshot loop">
+  <p class="eyebrow">How Claude guided the setup</p>
+  <h2 class="in">My method for the technical part: screenshot, ask, follow</h2>
+  <div class="flow">
+    <div class="st in d1"><p class="n">01</p><h3>Screenshot</h3><p class="txt">Whatever was on my screen.</p></div>
+    <svg class="arr in d1" aria-hidden="true"><use href="#arrow"/></svg>
+    <div class="st in d2"><p class="n">02</p><h3>Send to Claude</h3><p class="txt">“What do I do next?”</p></div>
+    <svg class="arr in d2" aria-hidden="true"><use href="#arrow"/></svg>
+    <div class="st in d3"><p class="n">03</p><h3>Follow the steps</h3><p class="txt">Accounts, installs, package setup.</p></div>
+    <svg class="arr in d3" aria-hidden="true"><use href="#arrow"/></svg>
+    <div class="st in d4"><p class="n">04</p><h3>Repeat</h3><p class="txt">Until Node.js, npm and the packages were ready.</p></div>
+  </div>
+  <div class="spacer"></div>
+  <p class="foot"><b>Honestly:</b> I couldn’t explain everything happening behind the scenes. That’s part of why I wanted to share this.</p>
+  <div class="notes"><p>Claude guided me through the entire technical setup: which accounts I needed, what software to install, how to prepare the packages. I installed Node.js, worked with npm, and prepared the React, Vue and MCP packages.</p><p>And I mean it really guided me. I’d take a screenshot of whatever was on my screen, send it to Claude, and it told me exactly what to do next. I genuinely couldn’t explain everything happening behind the scenes — and that’s part of why I wanted to share this.</p></div>
 </section>
 
 <!-- 11 -->
@@ -369,19 +370,6 @@ body:hover .nav, .nav:focus-within { opacity: 1; }
 </section>
 
 <!-- 12 -->
-<section class="slide dark" data-title="Hosting, analytics, SEO">
-  <p class="eyebrow">Hosting, analytics and SEO</p>
-  <h2 class="in">Getting launch-ready meant questions I’d never had to ask</h2>
-  <div class="rows">
-    <div class="row in d1"><p class="k">Where does the code live?</p><p class="v">A repository for the source code</p></div>
-    <div class="row in d2"><p class="k">Where is it hosted?</p><p class="v">Cloudflare, which also forwards the site’s email</p></div>
-    <div class="row in d3"><p class="k">Analytics and cookies?</p><p class="v">Cookie-free Umami analytics, so no cookie banner</p></div>
-    <div class="row in d4"><p class="k">Search engines</p><p class="v mono" style="font-size:26px">sitemap · robots.txt · canonical URLs · metadata · Open Graph images</p></div>
-  </div>
-  <div class="notes"><p>Then came the technical side of launching. Where to store the source code, where to host the site, what analytics to use, and whether I even needed cookies.</p><p>I also wanted it properly set up for search engines, so we worked on the sitemap, robots.txt, canonical URLs, metadata and Open Graph images for link sharing. Claude did most of the implementation, with extra research through ChatGPT.</p></div>
-</section>
-
-<!-- 13 -->
 <section class="slide light" data-title="Cross-checking">
   <p class="eyebrow">Using several AI tools to cross-check</p>
   <h2 class="in">When I don’t fully understand the tech, I don’t trust a single AI</h2>
@@ -396,7 +384,38 @@ body:hover .nav, .nav:focus-within { opacity: 1; }
   <div class="notes"><p>Because I’m working with technologies I don’t fully understand, I don’t like relying on one AI tool for every decision. I jump between Claude and ChatGPT to cross-check, and sometimes ask Gemini or Grok too.</p><p>If one tool gives me wrong information, another might catch it. That doesn’t guarantee correctness, but it helps me spot inconsistencies and questions that deserve more investigation — which matters most when you’re outside your area of expertise.</p></div>
 </section>
 
+<!-- 13 -->
+<section class="slide dark" data-title="Hosting, analytics, SEO">
+  <p class="eyebrow">Hosting, analytics and SEO</p>
+  <h2 class="in">Getting launch-ready meant questions I’d never had to ask</h2>
+  <div class="rows">
+    <div class="row in d1"><p class="k">Where does the code live?</p><p class="v">A repository for the source code</p></div>
+    <div class="row in d2"><p class="k">Where is it hosted?</p><p class="v">Cloudflare, which also forwards the site’s email</p></div>
+    <div class="row in d3"><p class="k">Analytics and cookies?</p><p class="v">Cookie-free Umami analytics, so no cookie banner</p></div>
+    <div class="row in d4"><p class="k">Search engines</p><p class="v mono" style="font-size:26px">sitemap · robots.txt · canonical URLs · metadata · Open Graph images</p></div>
+  </div>
+  <div class="notes"><p>Then came the technical side of launching. Where to store the source code, where to host the site, what analytics to use, and whether I even needed cookies.</p><p>I also wanted it properly set up for search engines, so we worked on the sitemap, robots.txt, canonical URLs, metadata and Open Graph images for link sharing. Claude did most of the implementation, with extra research through ChatGPT.</p></div>
+</section>
+
 <!-- 14 -->
+<section class="slide navy" data-title="Figma Community">
+  <p class="eyebrow">Publishing to the Figma Community</p>
+  <div class="split wide-img">
+    <div>
+      <h2 class="in" style="font-size:64px">Back to where the icons started: Figma</h2>
+      <div class="rows" style="margin-top:40px">
+        <div class="row in d1"><p class="k" style="width:230px">3,000+</p><p class="v">icons uploaded to the community file by Claude</p></div>
+        <div class="row in d2"><p class="k" style="width:230px">~15 min</p><p class="v">I set up one panel as the example, Claude copied the rules to the rest</p></div>
+        <div class="row in d3"><p class="k" style="width:230px">Why</p><p class="v">Another way to discover the website, and easier for people who prefer working in Figma</p></div>
+      </div>
+    </div>
+    <figure class="shot in d2"><img src="images/figma-community.png" alt="The KOSA Icons file on the Figma Community"><div class="ph"><div>Screenshot of the Figma Community file<br><code>images/figma-community.png</code></div></div></figure>
+  </div>
+  <p class="foot" style="margin-top:32px"><b>“Can you make a plugin?”</b> It can, but first let’s see how popular the icons get.</p>
+  <div class="notes"><p>Ultimately, I wanted to make a Figma Community file too. It’s another way for people to discover the website, and it makes the icons more accessible for people who prefer working that way.</p><p>Claude uploaded more than 3,000 icons in less than 15 minutes or so. It was extremely quick and saved me a lot of time again. I set up just one panel of icons as an example, and it copied the rules from there. Almost everything in this community file was added by Claude.</p><p>I also asked whether I could make a plugin. It said it actually can make one, but let’s see how popular the icons get first, and whether there’s a need for me to work on this any more.</p></div>
+</section>
+
+<!-- 15 -->
 <section class="slide band" data-title="Recap">
   <p class="eyebrow">Where it ended up</p>
   <p class="statement in">From icons in a Figma file to a website with its own library, integrations and infrastructure.</p>
@@ -408,7 +427,7 @@ body:hover .nav, .nav:focus-within { opacity: 1; }
   <div class="notes"><p>So that’s how the project evolved from a collection of icons in a Figma file into an actual website with its own library, integrations and technical infrastructure.</p><p>And if you’re still waiting to try because others seem further ahead — share what you learn anyway. Fatih’s talk is the reason I tried this.</p></div>
 </section>
 
-<!-- 15 -->
+<!-- 16 -->
 <section class="slide dark" data-title="Thank you" style="justify-content:center">
   <svg class="in" style="width:96px;height:96px;margin-bottom:48px" aria-label="KOSA Icons logo"><use href="#logo"/></svg>
   <h1 class="in d1">Thank you</h1>
