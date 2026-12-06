@@ -27,8 +27,8 @@
 html, body { margin: 0; height: 100%; background: #05060B; overflow: hidden; font-family: var(--font); }
 
 /* 1920x1080 stage, scaled to fit the window */
-.viewport { position: fixed; inset: 0; display: grid; place-items: center; }
-.stage { position: relative; width: 1920px; height: 1080px; flex: none; transform-origin: center center; overflow: hidden; }
+.viewport { position: fixed; inset: 0; overflow: hidden; }
+.stage { position: absolute; left: 50%; top: 50%; width: 1920px; height: 1080px; transform-origin: center center; transform: translate(-50%, -50%); overflow: hidden; }
 .slide { position: absolute; inset: 0; padding: 120px 128px; display: flex; flex-direction: column; opacity: 0; visibility: hidden; transition: opacity .45s ease, visibility 0s linear .45s; }
 .slide.active { opacity: 1; visibility: visible; transition: opacity .45s ease; }
 .slide.dark { background: var(--night); color: #F4F4F5; }
@@ -455,7 +455,7 @@ body:hover .nav, .nav:focus-within { opacity: 1; }
 
   function fit() {
     var k = Math.min(window.innerWidth / 1920, window.innerHeight / 1080);
-    stage.style.transform = 'scale(' + k + ')';
+    stage.style.transform = 'translate(-50%, -50%) scale(' + k + ')';
   }
   window.addEventListener('resize', fit); fit();
 
